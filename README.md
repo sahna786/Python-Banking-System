@@ -29,3 +29,11 @@ Input Validation: Ensures the withdrawal amount is strictly greater than zero.
 Overdraft Protection: Prevents withdrawals that exceed the currently available account balance.
 
 Balance Update: Displays the remaining balance immediately after a successful withdrawal.
+
+## 🛡️ Validation Rules Summary
+
+Login: Must match an existing account and corresponding PIN/password.
+
+Deposit: amount > 0
+
+Withdrawal: 0 < amount <= current_balance
